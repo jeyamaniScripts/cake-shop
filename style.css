@@ -1,0 +1,74 @@
+body {
+  font-size: 1rem;
+  padding-top: 1.7rem; /* adjust if navbar is taller */
+  font-family: "Poppins", sans-serif;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+.nav-logo {
+  font-family: "Rock Salt", cursive;
+  font-size: 3rem;
+  color: white;
+}
+.navbar-logo {
+  font-family: "Rock Salt", cursive;
+  color: #fc0015;
+}
+
+ul {
+  list-style: none;
+}
+.carousel-item img {
+  height: 320px; /* pick a size you like */
+  width: 100%;
+  object-fit: cover; /* crop to fill */
+  display: block;
+}
+/* @media (min) */
+.card-img {
+  width: 100%;
+  height: 14rem;
+}
+.card-title {
+  font-size: 1.2rem;
+}
+
+h2,
+p {
+  padding: 0;
+  margin: 0;
+}
+.features {
+  display: flex;
+  justify-content: space-between;
+}
+.samll {
+  font-size: small;
+}
+/* X-Small 	None 	<576px
+Small 	sm 	≥576px
+Medium 	md 	≥768px
+Large 	lg 	≥992px
+Extra large 	xl 	≥1200px
+Extra extra large 	xxl 	≥1400px */
+.bg-color {
+  background-color: #fc0015;
+}
+.bg-footer {
+  background-color: #ffe9d9;
+  color: #fc0015;
+}
+
+nav {
+  color: white;
+}
+input:focus {
+  border-color: #fc0015;
+}
+
+.inputs {
+  width: 200px;
+  height: fit-content;
+}
